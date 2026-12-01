@@ -1,6 +1,10 @@
 {
   "name": "mercury",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adammhal/mercury-odin.git"
+  },
   "description": "Mercury: get PC games into Steam on the Odin 2",
   "type": "module",
   "scripts": {
